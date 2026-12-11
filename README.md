@@ -104,9 +104,9 @@ How GrowDM runs. The queue takes the spike when a reel goes viral, so the API st
 Press play. Sound on.
 
 <table><tr>
-<td width="33%" align="center"><b>“Ban AI?”</b><br><video src="https://github.com/user-attachments/assets/b634488e-bbb0-4cfe-8ba4-9a54dbdece49" controls></video><br>News explainer. Protest footage, data cards, and a speaker who stays in frame from the first second.</td>
-<td width="33%" align="center"><b>Instagram&#x27;s new AI label</b><br><video src="https://github.com/user-attachments/assets/d6965951-5af6-4586-be57-8f3ef6c20dc4" controls></video><br>Tutorial. An AI clip stops the scroll, then the exact setting to switch on.</td>
-<td width="33%" align="center"><b>Loan closed? Get these 5 papers</b><br><video src="https://github.com/user-attachments/assets/329e8dea-5ab5-4a75-851d-447b316b3ba3" controls></video><br>Finance explainer. Document cards count up while key words land as captions.</td>
+<td width="33%" align="center" valign="top"><b>“Ban AI?”</b><br><video src="https://github.com/user-attachments/assets/329e8dea-5ab5-4a75-851d-447b316b3ba3" controls></video><br>News explainer. Protest footage, data cards, and a speaker who stays in frame from the first second.</td>
+<td width="33%" align="center" valign="top"><b>Instagram&#x27;s new AI label</b><br><video src="https://github.com/user-attachments/assets/d6965951-5af6-4586-be57-8f3ef6c20dc4" controls></video><br>Tutorial. An AI clip stops the scroll, then the exact setting to switch on.</td>
+<td width="33%" align="center" valign="top"><b>Loan closed? Get these 5 papers</b><br><video src="https://github.com/user-attachments/assets/b634488e-bbb0-4cfe-8ba4-9a54dbdece49" controls></video><br>Finance explainer. Document cards count up while key words land as captions.</td>
 </tr></table>
 
 [Watch 39 more edits](https://claude.ai/artifact/NMK9cvYykgSZb7wFPYDQmc)
